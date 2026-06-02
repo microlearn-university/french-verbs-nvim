@@ -6,12 +6,12 @@ local M = {}
 M.pronouns = { "je", "tu", "il", "nous", "vous", "ils" }
 
 M.tenses = {
-  { id = "present",       label = "présent" },
-  { id = "imparfait",     label = "imparfait" },
-  { id = "futur",         label = "futur simple" },
-  { id = "conditionnel",  label = "conditionnel" },
-  { id = "subjonctif",    label = "subjonctif" },
-  { id = "passe_compose", label = "passé composé" },
+  { id = "present",       label = "présent",      example = "I speak / I am speaking" },
+  { id = "imparfait",     label = "imparfait",    example = "I was speaking / I used to speak" },
+  { id = "futur",         label = "futur simple", example = "I will speak" },
+  { id = "conditionnel",  label = "conditionnel", example = "I would speak" },
+  { id = "subjonctif",    label = "subjonctif",   example = "it's important that I speak" },
+  { id = "passe_compose", label = "passé composé",example = "I spoke / I have spoken" },
 }
 
 M.list = {

@@ -17,12 +17,13 @@ local function build_pool()
         for _, pronoun in ipairs(verbs.pronouns) do
           if conj[pronoun] then
             table.insert(_pool, {
-              id          = verb.infinitive .. '::' .. tense.id .. '::' .. pronoun,
-              verb        = verb,
-              tense_id    = tense.id,
-              tense_label = tense.label,
-              pronoun     = pronoun,
-              answer      = conj[pronoun],
+              id            = verb.infinitive .. '::' .. tense.id .. '::' .. pronoun,
+              verb          = verb,
+              tense_id      = tense.id,
+              tense_label   = tense.label,
+              tense_example = tense.example,
+              pronoun       = pronoun,
+              answer        = conj[pronoun],
             })
           end
         end

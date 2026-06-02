@@ -106,6 +106,7 @@ local function build_question_lines(q, session, hint_text, result)
     pad(q.verb.infinitive .. '   ' .. q.verb.english),
     '',
     pad('Tense:    ' .. q.tense_label),
+    pad('          "' .. (q.tense_example or '') .. '"'),
     pad('Pronoun:  ' .. q.pronoun),
     '',
     pad(rule()),
